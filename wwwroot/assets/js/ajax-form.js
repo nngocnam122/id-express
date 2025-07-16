@@ -1,0 +1,84 @@
+$(function() {
+
+	// Get the form.
+	var form = $('#contact-form');
+
+	// Get the messages div.
+	var formMessages = $('.ajax-response');
+
+	// Set up an event listener for the contact form.
+	$(form).submit(function(e) {
+		// Stop the browser from submitting the form.
+		e.preventDefault();
+
+		// Serialize the form data.
+		var formData = $(form).serialize();
+
+		// Submit the form using AJAX.
+		$.ajax({
+			type: 'POST',
+			url: $(form).attr('action'),
+			data: formData
+		})
+		.done(function(response) {
+			// Make sure that the formMessages div has the 'success' class.
+			$(formMessages).removeClass('error');
+			$(formMessages).addClass('success');
+
+			// Set the message text.
+			$(formMessages).text(response);
+
+			// Clear the form.
+			$('#contact-form input,#contact-form textarea').val('');
+		})
+		.fail(function(data) {
+			// Make sure that the formMessages div has the 'error' class.
+			$(formMessages).removeClass('success');
+			$(formMessages).addClass('error');
+
+			// Set the message text.
+			if (data.responseText !== '') {
+				$(formMessages).text(data.responseText);
+			} else {
+				$(formMessages).text('Oops! An error occured and your message could not be sent.');
+			}
+		});
+	});
+
+
+});
+
+function trackShipment() {
+	const trackingNumber = document.getElementById("tracking-number").value;
+	const carrier = document.getElementById("carrier").value;
+
+	// Kiểm tra xem đã nhập mã tracking và chọn hãng vận chuyển chưa
+	if (!trackingNumber) {
+		alert("Vui lòng nhập mã tracking.");
+		return;
+	}
+	if (!carrier) {
+		alert("Vui lòng chọn hãng vận chuyển.");
+		return;
+	}
+
+	let trackingUrl;
+
+	// Gán URL tracking tương ứng với hãng vận chuyển
+	if (carrier === "ups") {
+		trackingUrl = `https://www.ups.com/track?loc=vi_VN&tracknum=${trackingNumber}`;
+	} else if (carrier === "fedex") {
+		trackingUrl = `https://www.fedex.com/apps/fedextrack/?action=track&trackingnumber=${trackingNumber}`;
+	} else if (carrier === "dhl") {
+		trackingUrl = `https://www.dhl.com/vn-vi/home/tracking/tracking-express.html?submit=1&tracking-id=${trackingNumber}`;
+	} else if (carrier === "vina") {
+		trackingUrl = `http://vina.dw-express.cn/#/login?order=${trackingNumber}`;
+	}
+
+	// Mở trang tracking trong tab mới
+	https: if (trackingUrl) {
+		window.open(trackingUrl, "_blank");
+	} else {
+		alert("Không thể xác định URL tracking.");
+	}
+}

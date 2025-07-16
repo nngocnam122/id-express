@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IDExpress_25May2025", "IDExpress_25May2025.csproj", "{805FF798-7863-4F9B-8415-6BA43821EF7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{805FF798-7863-4F9B-8415-6BA43821EF7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{805FF798-7863-4F9B-8415-6BA43821EF7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{805FF798-7863-4F9B-8415-6BA43821EF7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{805FF798-7863-4F9B-8415-6BA43821EF7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72DFF63C-B391-4D6E-A293-DD2B18735E97}
+	EndGlobalSection
+EndGlobal

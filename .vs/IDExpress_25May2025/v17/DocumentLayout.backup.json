@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nnnam\\Downloads\\IDExpress_25May2025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{805FF798-7863-4F9B-8415-6BA43821EF7C}|IDExpress_25May2025.csproj|c:\\users\\nnnam\\downloads\\idexpress_25may2025\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{805FF798-7863-4F9B-8415-6BA43821EF7C}|IDExpress_25May2025.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805FF798-7863-4F9B-8415-6BA43821EF7C}|IDExpress_25May2025.csproj|c:\\users\\nnnam\\downloads\\idexpress_25may2025\\views\\dichvu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{805FF798-7863-4F9B-8415-6BA43821EF7C}|IDExpress_25May2025.csproj|solutionrelative:views\\dichvu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 313,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nnnam\\Downloads\\IDExpress_25May2025\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nnnam\\Downloads\\IDExpress_25May2025\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-16T06:52:14.842Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nnnam\\Downloads\\IDExpress_25May2025\\Views\\DichVu\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\DichVu\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nnnam\\Downloads\\IDExpress_25May2025\\Views\\DichVu\\Index.cshtml",
+              "RelativeToolTip": "Views\\DichVu\\Index.cshtml",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAgwAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T12:45:13.027Z",
+              "IsPinned": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
